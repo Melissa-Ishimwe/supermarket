@@ -1,0 +1,9 @@
+# VS Code
+.vscode/
+
+# Java compiled files
+*.class
+bin/
+
+# JAR files (we will rebuild cleanly)
+*.jar
